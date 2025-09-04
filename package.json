@@ -1,0 +1,27 @@
+{
+  "name": "codeless_automation",
+  "version": "1.0.0",
+  "description": "This framework follows the gerkin syntax which makes manual testers to code low by using simple syntax for automation test script creation",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TejaKarri/Codeless_automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TejaKarri/Codeless_automation/issues"
+  },
+  "homepage": "https://github.com/TejaKarri/Codeless_automation#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@types/node": "^24.3.1",
+    "playwright": "^1.55.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
